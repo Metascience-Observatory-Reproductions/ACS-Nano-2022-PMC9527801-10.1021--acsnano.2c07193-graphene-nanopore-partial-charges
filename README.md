@@ -12,7 +12,8 @@
 - The paper presents these charges as the output of a CHELPG / Hartree–Fock/6-31G* calculation
   in Gaussian09, used as input to its MD simulations (Methods, "Charge Calculations"; Note S16).
   It does not say that any charge was drawn at random.
-- Each kind of atom has its charges in one fixed interval, the same in all four pore sizes, and the
+- Each kind of atom has its charges in one narrow interval across the pore sizes (slightly wider in
+  Table S21 for two kinds of atom), and the
   charges of bonded neighbours vary independently of each other (`checks.py`).
 
 **Paper.** Wan-Chi Lee, Anshaj Ronghe, Luis Francisco Villalobos, Shiqi Huang, Mostapha
